@@ -6,7 +6,7 @@
 Summary:	A high-performance asynchronous HTTP client library
 Name:		serf
 Version:	1.3.9
-Release:	7
+Release:	8
 License:	Apache License
 Group:		System/Libraries
 URL:		https://code.google.com/p/serf/
