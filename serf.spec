@@ -26,7 +26,7 @@ BuildRequires:	pkgconfig(uuid)
 BuildRequires:	pkgconfig(libxcrypt)
 BuildRequires:	pkgconfig(zlib)
 BuildRequires:	db-devel
-BuildRequires:	openldap-devel
+BuildRequires:	pkgconfig(ldap)
 BuildRequires:	scons
 
 %description
