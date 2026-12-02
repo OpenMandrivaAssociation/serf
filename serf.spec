@@ -9,7 +9,7 @@ Version:	1.3.9
 Release:	8
 License:	Apache License
 Group:		System/Libraries
-URL:		https://code.google.com/p/serf/
+URL:		https://serf.apache.org/
 Source0:	https://www.apache.org/dist/serf/%{name}-%{version}.tar.bz2
 Patch0:		lib%{name}-norpath.patch
 Patch1:		lib%{name}-python3.patch
