@@ -15,6 +15,7 @@ Patch0:		lib%{name}-norpath.patch
 Patch1:		lib%{name}-python3.patch
 Patch2:		lib%{name}-1.3.9-bio-ctrl.patch
 Patch3:		lib%{name}-1.3.9-errgetfunc.patch
+Patch5:		serf-1.3.9-openssl4.patch
 %ifarch %{x86_64} aarch64 riscv64
 Patch4:		serf-1.3.9-lib64.patch
 %endif
