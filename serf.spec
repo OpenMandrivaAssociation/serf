@@ -5,15 +5,13 @@
 
 Summary:	A high-performance asynchronous HTTP client library
 Name:		serf
-Version:	1.3.9
-Release:	8
+Version:	1.3.10
+Release:	1
 License:	Apache License
 Group:		System/Libraries
 URL:		https://serf.apache.org/
 Source0:	https://www.apache.org/dist/serf/%{name}-%{version}.tar.bz2
 Patch0:		lib%{name}-norpath.patch
-Patch1:		lib%{name}-python3.patch
-Patch2:		lib%{name}-1.3.9-bio-ctrl.patch
 Patch3:		lib%{name}-1.3.9-errgetfunc.patch
 Patch5:		serf-1.3.9-openssl4.patch
 %ifarch %{x86_64} aarch64 riscv64
